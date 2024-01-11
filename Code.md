@@ -5,7 +5,5 @@ To import SNTC to the script we use: `local Class = require(game:GetService("Ser
 The variable name can be whatever you want.
 
 # Load the methods
-``
-local Class = require(game:GetService("ServerScriptService"):WaitForChild("SNTC"))
-Class.load()
-``
+`local Class = require(game:GetService("ServerScriptService"):WaitForChild("SNTC"))`
+`Class.load()`
